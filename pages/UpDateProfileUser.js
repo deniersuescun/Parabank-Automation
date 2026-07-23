@@ -20,8 +20,10 @@ export class UpDateProfileUser {
     async upDateUser(UpDateProfile) {
 
     await this.UpDateContacInfo.click();
-    await this.page.waitForLoadState('networkidle');
 
+    await this.page.waitForURL('**/updateprofile.htm');
+
+    await expect(this.firstName).not.toHaveValue('', { timeout: 10000 });
     await this.firstName.fill(UpDateProfile.firstName);
     await this.lastName.fill(UpDateProfile.lastName);
     await this.address.fill(UpDateProfile.address);
