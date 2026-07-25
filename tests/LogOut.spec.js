@@ -27,7 +27,7 @@ test('Log Out User', async ({ page }) => {
     // realizar log out
     await logOut.logOutUser();
     // valdiar pantalla de login
-    await logOut.homeLogin();
+    await logOut.verifyLogout();
 
     
 });
