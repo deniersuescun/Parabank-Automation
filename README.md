@@ -271,3 +271,4 @@ Durante el desarrollo de este proyecto se fortalecieron conocimientos en:
 ---
 
 ## ⭐ Si este proyecto te resultó interesante, considera dejar una estrella en el repositorio.
+Proyecto desarrollado con fines formativos y como demostración de conocimientos en automatización de pruebas End-to-End con Playwright.
